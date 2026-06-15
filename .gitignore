@@ -1,0 +1,17 @@
+# Secret keys and environment variables
+.env
+
+# Virtual environment
+venv/
+
+# Python bytecode and cache
+__pycache__/
+*.pyc
+*.pyo
+
+# macOS system files
+.DS_Store
+
+# Audio files (recordings, test clips)
+*.mp3
+*.wav
